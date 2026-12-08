@@ -1,0 +1,75 @@
+name: Bug report
+description: Something in Keel doesn't work as it should.
+title: "[Bug] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. For a **security problem**, don't use this form: [report it privately](https://github.com/KevinPanchal2444/keel-releases/security/advisories/new).
+  - type: input
+    id: version
+    attributes:
+      label: Keel version
+      description: Settings → About this copy of Keel.
+      placeholder: "0.1.3"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Windows 11
+        - Windows 10
+        - macOS (Apple Silicon)
+        - macOS (Intel)
+        - Linux (.deb)
+        - Linux (.rpm)
+        - Linux (AppImage)
+    validations:
+      required: true
+  - type: input
+    id: os-version
+    attributes:
+      label: OS version
+      placeholder: "macOS 15.2, Windows 11 24H2, Ubuntu 24.04…"
+  - type: textarea
+    id: steps
+    attributes:
+      label: What you did
+      description: The steps that lead to the problem.
+      placeholder: |
+        1. Open a repo bound to …
+        2. Click Push
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happened instead
+      description: Include any message Keel showed. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Log
+      description: |
+        Settings → Log file → Show. Paste the lines around the problem. Logs never contain tokens, but check them first and remove repository names you'd rather keep private.
+      render: text
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before sending
+      options:
+        - label: I'm on the latest release, or the problem is still there after updating.
+          required: false
+        - label: I removed anything private from the log and screenshots.
+          required: true

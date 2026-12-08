@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Report a security problem
+    url: https://github.com/KevinPanchal2444/keel-releases/security/advisories/new
+    about: Privately, so it can be fixed before anyone else knows.
+  - name: Installing Keel
+    url: https://github.com/KevinPanchal2444/keel-releases/blob/main/INSTALL.md
+    about: Downloading, checking and installing Keel, and fixes for common problems.

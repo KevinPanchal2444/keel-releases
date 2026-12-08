@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3B6FF0"/>
+      <stop offset="1" stop-color="#1A3A9C"/>
+    </linearGradient>
+  </defs>
+  <rect x="40" y="40" width="944" height="944" rx="210" fill="url(#bg)"/>
+  <!-- sails -->
+  <path fill="#fff" d="M540 176 L540 548 L786 548 Z"/>
+  <path fill="#fff" fill-opacity="0.72" d="M484 236 L484 548 L272 548 Z"/>
+  <!-- hull -->
+  <path fill="#fff" d="M178 590 H846 L768 702 H256 Z"/>
+  <!-- keel -->
+  <path fill="#fff" d="M466 702 H558 L538 858 H486 Z"/>
+</svg>
